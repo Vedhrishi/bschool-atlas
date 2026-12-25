@@ -58,4 +58,5 @@ Open `index.html` in a browser, or serve the folder (`python3 -m http.server`). 
 Edit the figure, its `asOf` month and its source in `data/countries.js` or `data/india.js`, update `checked`, run `node --test`, and push. The site redeploys automatically.
 
 ## License
-MIT © [Pasupuleti VedhRishi](https://www.linkedin.com/in/vedhrishi-pasupuleti)
+
+Copyright (c) 2026 Pasupuleti Vedh Rishi. All rights reserved. See [LICENSE](LICENSE).
