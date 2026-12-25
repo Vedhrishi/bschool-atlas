@@ -4,7 +4,7 @@
 
 Built by **[Pasupuleti VedhRishi](https://www.linkedin.com/in/vedhrishi-pasupuleti)**.
 
-**Live site:** https://vedhrishi.github.io/bschool-atlas/
+**Live site:** https://vedhrishi-bschool-atlas.vercel.app/
 
 ![Home](docs/home.png)
 
