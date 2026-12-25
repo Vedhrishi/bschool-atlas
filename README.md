@@ -46,9 +46,9 @@ Code: [`finance.js`](finance.js) (model), [`project.js`](project.js) (projection
 - Not financial advice. Data last checked October 2026.
 
 ## Tech
-- Plain HTML, CSS and JavaScript. No framework, no build step, no backend, no tracking.
+- Plain HTML, CSS and JavaScript. No framework, no bundler, no backend, no tracking. `build.sh` only runs the tests and copies the site files.
 - 30 automated tests (`node --test`) covering the finance maths, projections and data integrity.
-- GitHub Actions runs the tests and deploys to GitHub Pages on every push to `main`.
+- GitHub Actions runs the tests, and Vercel deploys every push to `main`.
 - World map from [Natural Earth](https://www.naturalearthdata.com/) (public domain) via `world-atlas`; `npm install && npm run build:map` regenerates `data/world.js`.
 
 ## Run locally
